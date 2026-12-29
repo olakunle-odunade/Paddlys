@@ -4,7 +4,7 @@
     "slug": "Paddlys",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/logo.webp",
     "scheme": "paddlys",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -32,7 +32,8 @@
           "image": "./assets/images/logo.webp",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,

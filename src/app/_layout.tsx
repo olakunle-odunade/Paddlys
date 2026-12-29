@@ -1,11 +1,27 @@
 import { Stack } from "expo-router";
+import "../../global.css"
+import * as SplashScreen from 'expo-splash-screen';
+import { AppAssetsProvider } from "./providers/AppAssetsProvider";
 
 
-export default function TabLayout() {
- 
+SplashScreen.preventAutoHideAsync();
+
+
+export default function Layout() {
+
+  const RootLayout = () => {
+    return (
+      <Stack>
+        <Stack.Screen name="index"/>
+      </Stack>
+    )
+
+  } 
+
   return(
-    <Stack>
-      <Stack.Screen name="index"/>
-    </Stack>
+    <AppAssetsProvider>
+        <RootLayout/>
+    </AppAssetsProvider>
+  
   )
 }

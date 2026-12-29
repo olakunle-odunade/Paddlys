@@ -1,5 +1,10 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
+
+
+nativewind-env.d.ts
+
+
 # dependencies
 node_modules/
 
@@ -30,8 +35,11 @@ yarn-error.*
 .DS_Store
 *.pem
 
+
+
 # local env files
-.env*.local
+.env
+.local
 
 # typescript
 *.tsbuildinfo
