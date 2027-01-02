@@ -10,7 +10,7 @@ interface PropsType {
 }
 
 
-export function AppAssetsProvider({children} : PropsType){
+export default function AppAssetsProvider({children} : PropsType){
 
     const [imageLoaded, setImageLoaded] = useState(false)
 
